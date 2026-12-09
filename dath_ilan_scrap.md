@@ -338,3 +338,11 @@ https://www.lesswrong.com/posts/gvA4j8pGYG4xtaTkw/i-m-from-a-parallel-earth-with
 https://www.reddit.com/r/rational/comments/mmmxg7/im_from_a_parallel_earth_with_much_higher/?share_id=JOuJBjrQBH_c9la7wbpho
 
 Address the "it's just an April Fools' Day joke that got filled in"
+
+
+the bioweapons accusation is unhinged, but the problem with secrecy is, I don't actually have a better suggestion: https://www.verysane.ai/p/ai-safety-is-mostly-a-sex-cult-in-berkeley-california
+
+
+Things to ask the chatrooom—
+ * where was the tag about Carissa not believing that people would be so obedient to obey the cities
+
