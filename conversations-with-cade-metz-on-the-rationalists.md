@@ -4,7 +4,7 @@
 
 _New York Times_ reporter Cade Metz has been writing a book about the people who believed in AGI before it was cool. That's a subject that I think I know some things about, so we had some on-the-record conversations in 2025, which I'd like to publish here—for transparency's sake, not because a 32K-word transcript and recording dump is necessarily that interesting.
 
-The transcripts below have been edited for clarity, and relevant hyperlinks have been inserted. (Hyperlinks in emails are in the original.) There are a few redactions indicated by "[...]" where either we went off the record or I wanted to cut something from this publication.
+The transcripts below have been edited for clarity and relevant hyperlinks have been inserted. (Hyperlinks in emails are in the original.) There are a few redactions indicated by "[...]" where either we went off the record or I wanted to cut something from this publication.
 
 ## 21 March 2025
 
@@ -162,7 +162,7 @@ The transcripts below have been edited for clarity, and relevant hyperlinks have
 
 **ZMD**: I like your book idea better, because, I told to the journalist I was talking to, it's so unfortunate that this is the—like it's an interesting true crime story, but it's not the thing I want people to be paying attention to, because the thing that's interesting in this area of ideaspace is the philosophy of AI stuff, and not the people who misinterpreted the philosophy of AI into thinking that they should start a trans vegan murder cult.
 
-**CM**: What about Dan Hendrycks, is he _[inaudable]_
+**CM**: What about Dan Hendrycks, is he _[inaudible]_
 
 **ZMD**: I did not know him. But he was influenced, right? I read a newspaper profile of him that mentioned he decided to focus his career on AI safety after talking to 80,000 Hours, or something like that.
 
@@ -170,7 +170,7 @@ The transcripts below have been edited for clarity, and relevant hyperlinks have
 
 **ZMD**: I don't know, not terribly big. If I had to just wild guess, maybe 10 employees and some contractors or something; it's a small non-profit. As a non-profit, they actually file tax forms that have their employee list, I think.
 
-**CM**: Well, congratulations on going back for your degree. Thanks for meeting. Sorry I had to keep it short this time. _[inaudable]_
+**CM**: Well, congratulations on going back for your degree. Thanks for meeting. Sorry I had to keep it short this time. _[inaudible]_
 
 **ZMD**: Okay.
 
@@ -210,7 +210,7 @@ The transcripts below have been edited for clarity, and relevant hyperlinks have
 
 **ZMD**: I actually had seen some of Yudkowsky's essays before that, but just as one-off essays and not following this blog that is updating almost every day. But he had written—this was on his old, old site—an FAQ about the meaning of life, which was just a page arguing that, we need to get to the singularity. That's the only thing that matters. I guess this was a prominent enough webpage that I had already seen it. I'm trying to remember if I had already seen it at this time, but he also had the introduction to Bayesian reasoning. I was already broadly pro-transhumanist in the sense of Ray Kurzweil. So I wasn't sold on his particular thesis about AI and the singularity, but I was generally positive on, yep, the future is going to be different. Technology is going to do wild stuff. It's probably going to be good.
 
-**CM**: So you read the meaning of life in that context and don't buy into everything and, say, when you discover _Cvercoming Bias_, do you think about the relationship between those two things at that point or at any point?
+**CM**: So you read the meaning of life in that context and don't buy into everything and, say, when you discover _Overcoming Bias_, do you think about the relationship between those two things at that point or at any point?
 
 **ZMD**: I mean, no—so I think it's better to think of them as separate. And he even wrote [an essay when _Less Wrong_ was new, there was a temporary ban on, don't discuss AI/singularity topics because we're trying to found a new rationality website and it's a separate topic](https://www.lesswrong.com/posts/SqNvmwDxRibLXjMZN/and-say-no-more-of-it). And it turns out that these topics actually turn out to inform each other in surprising ways, but I think it's better to read the Sequences as just being about human rationality and not worry about the thing that indirectly inspired them.
 
@@ -400,7 +400,7 @@ And like, it's kind of sad that at the beginning, I, and I think a lot of people
 
 **CM**: I see. And all these people came to this movement through _Overcoming Bias_, I guess?
 
-**ZMD**: I mean, probably. I think CfAR's official co-founders are Anna Salomon, my friend, who probably won't talk to you, Julia Galef, and Andrew Critch, I think. I think he's at Berkeley, he does AI risk stuff, you know?
+**ZMD**: I mean, probably. I think CfAR's official co-founders are Anna Salamon, my friend, who probably won't talk to you, Julia Galef, and Andrew Critch, I think. I think he's at Berkeley, he does AI risk stuff, you know?
 
 **CM**: Yes. Okay, got it. Okay. So, all three of those were three people who might show up at these meetups.
 
@@ -706,7 +706,7 @@ Maybe a good example would be, you know, the COVID pandemic. In the early days o
 
 **ZMD**: Yeah, thanks.
 
-**CM**: Ultimately, like, so many fascinating. Somebody told me they think that I should go on to _LessWrong_ and sort of announce myself and, and I don't know, work through some of the, is that a good idea?
+**CM**: Ultimately, like, so many fascinating. Somebody told me they think that I should go on to LessWrong and sort of announce myself and, and I don't know, work through some of the, is that a good idea?
 
 **ZMD**: I mean, I would love to see that. I don't know if it's a good idea for your—I don't, I don't know if it would work for whatever you're trying to achieve.
 
@@ -769,7 +769,7 @@ Hey Zack: Thanks again for spending so much time chatting recently -- and even p
 
 Could you meet one last time? There are just a few more things I want to run by you:
 
---one read your memoir very closely. So powerful. There is one part of that I want to discuss to make sure I have it right. Basically, I want to understand why, ultimately, the Rationalist/Yudkowky view of gender was eye-opening/comforting/inspiring?
+--one read your memoir very closely. So powerful. There is one part of that I want to discuss to make sure I have it right. Basically, I want to understand why, ultimately, the Rationalist/Yudkowky [_sic_] view of gender was eye-opening/comforting/inspiring?
 
 --My editors at The Times have also asked me to put together a story I want to let you know about. Pretty straightforward
 
@@ -784,9 +784,9 @@ Cade
 **Date**: Mon, 5 May 2025 12:08:53 -0700  
 **Subject**: Re: Thanks again and one more request
 
-I\'m super-busy with coursework and finals for the next three weeks. Can meet again sometime after May 25.
+I'm super-busy with coursework and finals for the next three weeks. Can meet again sometime after May 25.
 
-\"Comforting\" is definitely the wrong word!! [\"Sexual Dimorphism in \...\"](http://unremediatedgender.space/2021/May/sexual-dimorphism-in-the-sequences-in-relation-to-my-gender-problems/) is spending a lot of time talking about how I came to disbelieve things that I used to believe in passionately. When someone loses their religion in favor of atheism (because they read up on evolution, the big bang, *&c*. and found it more convincing than Genesis), it\'s *not* because atheism is more \"comforting\" and \"inspiring\". It\'s because a harsh truth is more useful than a comforting lie.\
+"Comforting" is definitely the wrong word!! ["Sexual Dimorphism in \..."](http://unremediatedgender.space/2021/May/sexual-dimorphism-in-the-sequences-in-relation-to-my-gender-problems/) is spending a lot of time talking about how I came to disbelieve things that I used to believe in passionately. When someone loses their religion in favor of atheism (because they read up on evolution, the big bang, *&c*. and found it more convincing than Genesis), it's *not* because atheism is more "comforting" and "inspiring". It's because a harsh truth is more useful than a comforting lie.
 
 -----
 
@@ -797,7 +797,7 @@ I\'m super-busy with coursework and finals for the next three weeks. Can meet ag
 
 Now that is well said! Thank you.
 
-Would love to meet again after March 25.
+Would love to meet again after March [_sic_] 25.
 
 Cade
 
@@ -831,15 +831,15 @@ Cade
 **Date**: Sun, 15 Jun 2025 19:22:15 -0700  
 **Subject**: Re: Hello again
 
-Thanks for your patience. I\'m very confused what this book is about; I should not be an important character in a book about (especially) AGI *or* (probably) the rationalists.
+Thanks for your patience. I'm very confused what this book is about; I should not be an important character in a book about (especially) AGI *or* (probably) the rationalists.
 
-*I\'m* happy to talk about my personal war because it matters *to me*; it just doesn\'t seem like it should matter at all for your book. Was I correct to guess that fewer people have been willing to talk to you for coverage of the \"rationalists\" after the *Slate Star* affair, compared to other stories you\'ve worked on? If you\'re starved for sources and end up promoting random people who are willing to talk to you to \"important character\", that seems like a bad sign regarding the quality of the end product.
+*I'm* happy to talk about my personal war because it matters *to me*; it just doesn't seem like it should matter at all for your book. Was I correct to guess that fewer people have been willing to talk to you for coverage of the "rationalists" after the *Slate Star* affair, compared to other stories you've worked on? If you're starved for sources and end up promoting random people who are willing to talk to you to "important character", that seems like a bad sign regarding the quality of the end product.
 
-Your question on May 5 made it sound like you had read [\"Sexual Dimorphism in \...\"](http://unremediatedgender.space/2021/May/sexual-dimorphism-in-the-sequences-in-relation-to-my-gender-problems/), which is only \"part 0\" of what I\'ve been calling my memoir: [part 1](http://unremediatedgender.space/2023/Jul/blanchards-dangerous-idea-and-the-plight-of-the-lucid-crossdreamer/), [part 2](http://unremediatedgender.space/2023/Jul/a-hill-of-validity-in-defense-of-meaning/), [part 3](http://unremediatedgender.space/2023/Dec/if-clarity-seems-like-death-to-them/), [part 4](http://unremediatedgender.space/2024/Mar/agreeing-with-stalin-in-ways-that-exhibit-generally-rationalist-principles/), part 5 forthcoming.\
+Your question on May 5 made it sound like you had read ["Sexual Dimorphism in \..."](http://unremediatedgender.space/2021/May/sexual-dimorphism-in-the-sequences-in-relation-to-my-gender-problems/), which is only "part 0" of what I've been calling my memoir: [part 1](http://unremediatedgender.space/2023/Jul/blanchards-dangerous-idea-and-the-plight-of-the-lucid-crossdreamer/), [part 2](http://unremediatedgender.space/2023/Jul/a-hill-of-validity-in-defense-of-meaning/), [part 3](http://unremediatedgender.space/2023/Dec/if-clarity-seems-like-death-to-them/), [part 4](http://unremediatedgender.space/2024/Mar/agreeing-with-stalin-in-ways-that-exhibit-generally-rationalist-principles/), part 5 forthcoming.
 
-If you still want to chat more, pick a time next week (the week of the 22nd)? (I need to get my writing routine focused this week, end the disruption from being depressed after Less Online and the Reproductive Frontiers conference at Lighthaven last week.)\
+If you still want to chat more, pick a time next week (the week of the 22nd)? (I need to get my writing routine focused this week, end the disruption from being depressed after Less Online and the Reproductive Frontiers conference at Lighthaven last week.)
 
-Let me get back to you about the Diary entries (I don\'t think there\'s too much there, but I\'m waiting on guidance from Anna about whether I\'m supposed to redact anything; also reserving the right to back out if the forthcoming Lighthaven/Solstice piece is sufficiently terrible to override my bias towards Sharing Information without trying to control how it gets used).\
+Let me get back to you about the Diary entries (I don't think there's too much there, but I'm waiting on guidance from Anna about whether I'm supposed to redact anything; also reserving the right to back out if the forthcoming Lighthaven/Solstice piece is sufficiently terrible to override my bias towards Sharing Information without trying to control how it gets used).
 
 ------
 
@@ -848,7 +848,7 @@ Let me get back to you about the Diary entries (I don\'t think there\'s too much
 **Date**: Mon, 16 Jun 2025 23:30:38 -0700  
 **Subject**: Diary excerpts
 
-Attached are some of my old Diary entries from that might give a sense of the subcultural scene. (You can see from the entry-number gaps that I tried to cherry-pick entries that looked at least vaguely relevant to your story, skipping over entries that seemed less relevant or full of histrionic garbage.) These selections go from one entry in 2005 (first mention of Yudkowsky), to *Overcoming Bias* meetups in 2008, to a brief you-can-sleep-in-the-garage-and-we-won\'t-pay-you internship with the then-Singularity Institute in 2009, to subsequent visits with the gang in 2010.
+Attached are some of my old Diary entries from that might give a sense of the subcultural scene. (You can see from the entry-number gaps that I tried to cherry-pick entries that looked at least vaguely relevant to your story, skipping over entries that seemed less relevant or full of histrionic garbage.) These selections go from one entry in 2005 (first mention of Yudkowsky), to *Overcoming Bias* meetups in 2008, to a brief you-can-sleep-in-the-garage-and-we-won't-pay-you internship with the then-Singularity Institute in 2009, to subsequent visits with the gang in 2010.
 
 **Attachment**: [siai_diary.pdf](http://zackmdavis.net/docs/siai_diary.pdf)
 
@@ -1050,7 +1050,7 @@ And then it turned out that, at least on some topics where getting the correct m
 
 **CM**: When you say they're getting political pressure, specifically what is that pressure? Where is it coming from, and why do they have to bow to it?
 
-**ZMD**: Because they're worried that someone will write a _New York Times_ article insinuating that they're racists or sexists or transphobes. Which actually happened, by the way. That wasn't your intent, but that was—
+**ZMD**: Because they're worried that someone will write a _New York Times_ article insinuating that they're racists or sexists or transphobes. Which [actually happened](http://archive.today/2021.02.13-150621/https://www.nytimes.com/2021/02/13/technology/slate-star-codex-rationalists.html), by the way. That wasn't your intent, but that was—
 
 **CM**: I didn't say that. What I pointed out—well, we won't go into that. They're worried about people calling that out. Why are they worried about that?
 
@@ -1116,7 +1116,7 @@ And then it turned out that, at least on some topics where getting the correct m
 
 **ZMD**: Read the first section of part four; I think I explained my issues with it. 
 
-**CM**: I undersand, I think it boils down to, again, you're kind of paraphrasing, right; I've got to boil stuff down, I have space. I get it. We've gone over that. 
+**CM**: I understand, I think it boils down to, again, you're kind of paraphrasing, right; I've got to boil stuff down, I have space. I get it. We've gone over that. 
 
 **ZMD**: Okay.
 
@@ -1220,7 +1220,7 @@ The smart version of this idea for futurism is imagining that like, if you have 
 
 **CM**: Saw that _[inaudible]_. Said he was excited.
 
-**ZMD**: And like privately he, I mean he has a rationalization of why that was not technically lying, but like, functionally, that's a lie.
+**ZMD**: And like privately he, I mean he has a rationalization of [why that was not technically lying](https://x.com/jessi_cata/status/1462454555925434375), but like, functionally, that's a lie.
 
 **CM**: Do you think he was purposefully lying in the moment?
 
@@ -1338,21 +1338,21 @@ Hey Zack: Thanks again for chatting yesterday. Small question for now: do you ha
 **Date**: Wed, 25 Jun 2025 13:05:48 -0700  
 **Subject**: Re: thanks and blog post
 
-The post is [\"An OpenAI Board Seat Is Surprisingly Expensive\"](https://benjaminrosshoffman.com/an-openai-board-seat-is-surprisingly-expensive/), but I misremembered what the post is saying. (The title doesn\'t really capture it.) Ben is hypothesizing that more than just the money, what OpenAI was getting out of the deal was validation from OpenPhil as a legitimate \"AI safety\" actor.
+The post is ["An OpenAI Board Seat Is Surprisingly Expensive"](https://benjaminrosshoffman.com/an-openai-board-seat-is-surprisingly-expensive/), but I misremembered what the post is saying. (The title doesn't really capture it.) Ben is hypothesizing that more than just the money, what OpenAI was getting out of the deal was validation from OpenPhil as a legitimate "AI safety" actor.
 
-(This while none of the original AI safety people thought OpenAI was a good idea: see Ben in April 2017 on [\"OpenAI Makes Humanity Less Safe\"](https://benjaminrosshoffman.com/openai-makes-humanity-less-safe/), Scott Alexander in December 2015 on [\"Should AI Be Open?\"](https://slatestarcodex.com/2015/12/17/should-ai-be-open/) expressing the same concern but with Scott\'s characteristic timidity and waffling, Yudkowsky saying he [\"cried for 45 seconds or so\"](https://x.com/ESYudkowsky/status/1683592535569231873) at the OpenAI launch, *&c*.)
+(This while none of the original AI safety people thought OpenAI was a good idea: see Ben in April 2017 on ["OpenAI Makes Humanity Less Safe"](https://benjaminrosshoffman.com/openai-makes-humanity-less-safe/), Scott Alexander in December 2015 on ["Should AI Be Open?"](https://slatestarcodex.com/2015/12/17/should-ai-be-open/) expressing the same concern but with Scott's characteristic timidity and waffling, Yudkowsky saying he ["cried for 45 seconds or so"](https://x.com/ESYudkowsky/status/1683592535569231873) at the OpenAI launch, *&c*.)
 
 ⁂
 
-I want to explain the Bayesian thing that's going on in this passage that I couldn\'t explain in real time that I don\'t expect *New York Times* readers to get (because it was new to me at the time):
+I want to explain the Bayesian thing that's going on in this passage that I couldn't explain in real time that I don't expect *New York Times* readers to get (because it was new to me at the time):
 
 > When Anna said she was surprised by my SAT scores only being ninety-seventh percentile (as I had mentioned on our walk the previous afternoon), I said that I was surprised that she was surprised, and she said that I should expect her to have been surprised, given that I had said earlier that I thought she overestimated my abilities.
 
-A background axiom here is that [beliefs are for making predictions](https://www.readthesequences.com/Making-Beliefs-Pay-Rent-In-Anticipated-Experiences) about your future experiences: what it means to \"believe\" the sky is blue is that you *predict* that if you look up outside and open your eyes you\'ll see blue. \"Surprise\", then, is when you have an experience that you didn\'t predict. Being surprised means your beliefs were probably wrong; if you have correct beliefs, you shouldn\'t be surprised by things.
+A background axiom here is that [beliefs are for making predictions](https://www.readthesequences.com/Making-Beliefs-Pay-Rent-In-Anticipated-Experiences) about your future experiences: what it means to "believe" the sky is blue is that you *predict* that if you look up outside and open your eyes you'll see blue. "Surprise", then, is when you have an experience that you didn't predict. Being surprised means your beliefs were probably wrong; if you have correct beliefs, you shouldn't be surprised by things.
 
-Here, Anna thought I seemed impressive, so she was surprised that my standardized test scores were so low. (Her beliefs about my impressiveness made her predict that I would have scores to match, and that prediction didn\'t come true.)
+Here, Anna thought I seemed impressive, so she was surprised that my standardized test scores were so low. (Her beliefs about my impressiveness made her predict that I would have scores to match, and that prediction didn't come true.)
 
-I thought I wasn\'t impressive, so I didn\'t think she should have been surprised, but what Anna subsequently pointed out was that I hadn\'t thought through the implications of my own beliefs: my belief that Anna was overestimating me should have implied that her overestimation would make bad predictions about evidence about my abilities that didn\'t route through her own purportedly biased perceptions (*e.g*., test scores), and that those bad predictions would surprise her: thus, I should have expected her to be surprised.
+I thought I wasn't impressive, so I didn't think she should have been surprised, but what Anna subsequently pointed out was that I hadn't thought through the implications of my own beliefs: my belief that Anna was overestimating me should have implied that her overestimation would make bad predictions about evidence about my abilities that didn't route through her own purportedly biased perceptions (*e.g*., test scores), and that those bad predictions would surprise her: thus, I should have expected her to be surprised.
 
 ⁂
 
@@ -1363,11 +1363,11 @@ I have some follow-up commentary on this moment from our conversation yesterday.
 > **CM**: Do you get that some people really question you?  
 > **ZMD**: I think they are confused about some things.  
 
-The reason I think they're confused is, well, what would it even *mean* for there to not be an absolute truth? It doesn't make sense to think that rationalists believe AI existential risk is real but normies don\'t, but there\'s no absolute truth of the matter, because eventually, you expect these beliefs to make different predictions. If we invent AGI and nothing really changes, then the rationalists were wrong; if we invent AGI, and it kills a billion people, then the normies were wrong.
+The reason I think they're confused is, well, what would it even *mean* for there to not be an absolute truth? It doesn't make sense to think that rationalists believe AI existential risk is real but normies don't, but there's no absolute truth of the matter, because eventually, you expect these beliefs to make different predictions. If we invent AGI and nothing really changes, then the rationalists were wrong; if we invent AGI, and it kills a billion people, then the normies were wrong.
 
-We may not *know* what the truth is, but there\'s still going to be a truth (which you could call \"absolute\").
+We may not *know* what the truth is, but there's still going to be a truth (which you could call "absolute").
 
-We have a slogan, "The map is not the territory." When I try to imagine how someone could possibly disagree with this, my guess is that they're confusing the map and the territory: thinking, well, there are all these different groups that believe different things, how can you say there\'s an absolute truth? But the different groups\' beliefs are just different maps. There's still an underlying territory.
+We have a slogan, "The map is not the territory." When I try to imagine how someone could possibly disagree with this, my guess is that they're confusing the map and the territory: thinking, well, there are all these different groups that believe different things, how can you say there's an absolute truth? But the different groups' beliefs are just different maps. There's still an underlying territory.
 
 ----
 
@@ -1596,9 +1596,9 @@ End quote.
 
 **ZMD**: "Why Our Kind Can't Cooperate."
 
-**CM**: So it was on _Overcoming Bias_, one the last of the sequences.
+**CM**: So it was on _Overcoming Bias_, one of the last of the sequences.
 
-**ZMD**: It was _the_ last sequence, it was the sequence that appeared on _Less Wrong_ instead of _Overcoming Bias_, so in early 2009. I mentioned I had been talking to you and someone who had been broadly supportive of me and my work criticized it as, the fact that we can't even coordinate to not talk to the guy who doxxed Scott Alexander, is why our kind can't cooperate, it's epitomizing that tendency that Eliezer was complaining about.
+**ZMD**: It was _the_ last sequence, it was the sequence that appeared on _Less Wrong_ instead of _Overcoming Bias_, so in early 2009. I mentioned I had been talking to you and someone who had been broadly supportive of me and my work criticized it as, the fact that we can't even coordinate to not talk to the guy who doxed Scott Alexander, is why our kind can't cooperate, it's epitomizing that tendency that Eliezer was complaining about.
 
 **CM**: That's true. But they do a pretty good job of coordinating on that one.
 
@@ -1612,7 +1612,7 @@ End quote.
 
 **ZMD**: But so, that's just that's kind of why I wanted to—because again, I mentioned I did not like the religion angle in this piece, and so I was just worrying that, oh man, I really, really—I was worrying if the people criticizing me might have a point. I think if the book turns—I guess this is why I was curious, why I sent that email asking about if you could share drafts, because if you're not telling the truth about the book being more nuanced, then I think the people criticizing me probably had a point.
 
-**CM**: Well, of course it's more nuanced. It talks about all these ideas. I just told you about that. But think about it like this. You say that I'm the guy that doxxed Scott Alexander. I still—did I? The guy had just revealed his own name.
+**CM**: Well, of course it's more nuanced. It talks about all these ideas. I just told you about that. But think about it like this. You say that I'm the guy that doxed Scott Alexander. I still—did I? The guy had just revealed his own name.
 
 **ZMD**: I explained this game theory thing to you on April 22nd; I guess you didn't get it, but it's really important.
 
@@ -1620,7 +1620,7 @@ End quote.
 
 **ZMD**: Well, no, but I think this is pretty straightforward. He had a job as a psychiatrist.
 
-**CM**: I understand why he did it, okay. I also understand why _The New York Times_ and I did what we did. It was a clash of ideology. It went down the way it went down. It was astounding when it happened. And then, you know, I will walk down the street, and people will say that's the guy who doxxed Scott Alexander, and I think, did I? Did I dox him?
+**CM**: I understand why he did it, okay. I also understand why _The New York Times_ and I did what we did. It was a clash of ideology. It went down the way it went down. It was astounding when it happened. And then, you know, I will walk down the street, and people will say that's the guy who doxed Scott Alexander, and I think, did I? Did I dox him?
 
 **ZMD**: I mean, I'm not attached to that particular choice of word. The issue is, he wanted his political writing to stay under the pseudonym, and he didn't want that visibly tied to his identity as a psychiatrist, even though, as you have pointed out, he did not have very good opsec. The information was out there, but he was depending on a security-by-obscurity strategy, where the information was discoverable, but he didn't want it in _The New York Times_. It's true that he published the name first, but the reason he did that is because he knew that you were going to put it in _The New York Times_, and so he wanted it to happen on his terms.
 
@@ -1654,7 +1654,7 @@ End quote.
 
 **CM**: People have agreed with you since the earliest days of the Extropians, this is what they talk about. They say we don't believe in organized religion and this idea of heaven and hell; we're going to create our own afterlife here, with science and technology. It's a replacement.
 
-**ZMD**: There's a good post—I'm wondering if I should be embarrased to be citing the Sequences at this point.
+**ZMD**: There's a good post—I'm wondering if I should be embarrassed to be citing the Sequences at this point.
 
 **CM**: Of course not.
 
@@ -1776,4 +1776,4 @@ The conflict between you and Scott Alexander had a similar flavor. You were cred
 
 In recent years, Yudkowsky has apparently taken to [telling journalists that he's a "decision theorist"](https://time.com/collection/time100-ai/6309037/eliezer-yudkowsky/) rather than an "artificial intelligence researcher", presumably because his AI thinking never produced academically-legible achievements (because he was trying to come up with a theory of ultimate AGI "Friendliness", not implement something immediately useful the way people like Hinton, Sutskever, *&c*. have done), whereas [functional](https://arxiv.org/abs/1710.05060) (formerly ["timeless"](https://intelligence.org/files/TDT.pdf)) [decision theory](https://intelligence.org/files/DeathInDamascus.pdf) is a more academically credible concrete contribution.
 
-Not sure how you can maintain journalistic distance about this part in the book (the whole *SSC*-vs.*NYT* affair is presumably part of the story you\'re trying to tell, but in this case, *you* are an interested character in the story). Maybe switch to an autobiographical "gonzo" style for that chapter?!
+Not sure how you can maintain journalistic distance about this part in the book (the whole *SSC*-vs.*NYT* affair is presumably part of the story you're trying to tell, but in this case, *you* are an interested character in the story). Maybe switch to an autobiographical "gonzo" style for that chapter?!

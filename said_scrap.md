@@ -1,3 +1,26 @@
+
+- Alexander reddit comment
+- killing Socrates broken link
+- despite Alexander's protestations of "trust"
+- Falkovich [you]
+- not-discouraged LaTeX footnote
+- true views  ... to readers of the ban announcement
+- courtesy from, not of
+- "one of Achmiz's detractors", a commenter
+
+
+
+X Ngo
+X Nesov
+
+_ Hornbein
+_ abstractapplic
+_ Oldenziel
+
+
+
+
+
 Title: "Comment on 'Banning Said Achmiz'"
 
 I. Prologue
@@ -50,6 +73,8 @@ _ people who are driven off by criticism are game theoretic blackmail (fits in "
 
 https://www.datasecretslox.com/index.php/topic,15801.0.html
 
+
+
 _ the complaint was about not performing enough kindness and curiosity (https://www.lesswrong.com/posts/y7AcBDWsBsbojQufK/said-achmiz-s-shortform?commentId=wmTdbTZJyudWAmNkz), but the reason he asks so many questions is precisely because he doesn't think being more curious works (https://www.greaterwrong.com/posts/i2Dnu9n7T3ZCcQPxm/zetetic-explanation/comment/3FQAZCRgw762fPctZ)
 _ maybe kindness and curiosity in the ending?
 _ mention reptuation management more
@@ -76,6 +101,8 @@ _ contempt of court footnote, include "I hear and obey." https://www.lesswrong.c
 
 
 ----
+
+
 
 _ "Should they be exiled, rate-limited, punished, forced to apologize or celebrated? Your tone and words will communicate some distribution over those!" ... he seems unable to conceive of the concept of independent judgement
 
@@ -123,6 +150,9 @@ New direction: remember: we're going for contempt, not fury! Cut the Yudkowsky f
 
 
 annoyingly principled: https://www.lesswrong.com/posts/xG9Y2Mct7uZyt98yb/annoyingly-principled-people-and-what-befalls-them
+
+https://www.greaterwrong.com/posts/MyqGb24pM54rJhDpb/of-exclusionary-speech-and-gender-politics
+> Sorry—downvoting to −5 should be enough to show that the community disapproves of this lone commenter.
 
 -----
 
@@ -876,3 +906,9 @@ while deceiving the public about what rationality even is, _&c._
 
 
 
+
+Suppose Alice presents a proof that either has a potential error or is just written unclearly in a way that makes it hard to evaluate. Bob—in an async online forum that isn't going to run out of paper—asks a question about the part that isn't clear to him.
+
+If Alice thinks it's a dumb question and downvotes it without answering, I think that's fine: no one has the time to respond to every comment. If other people think it's a good question, they can vote it back up, and the readers will ultimately decide for themselves what they think of Alice's work.
+
+If Alice isn't content with ignoring Bob (and letting the readers judge that as they will), but instead tries to get him banned from the async online forum _because_ (a) some people might think less of her if she doesn't answer, and (b) she cannot help but read Bob's comments in a sneering voice, dripping with judgment, pointing a finger in a way that summons judgment and punishment, that's ... really suspicious, right?

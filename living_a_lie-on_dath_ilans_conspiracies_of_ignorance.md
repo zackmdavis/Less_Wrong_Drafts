@@ -86,9 +86,13 @@ In at least one case, the text depicts dath ilan as suffering practical conseque
 
 Given the costs, what could justify the history screen, in an advanced Society that otherwise seems to value knowledge? A fantasy author could easily an invent an answer: maybe there was a psychic plague that spread through memories, such that the infected must be not just physically quarantined, but forgotten. Medianworld authors have a tougher time insofar as we construe their genre as hard science fiction. Psychic plagues aren't real. What could _realistically_ justify the history screen? If it's bad when Orwell's Oceania does it, what could possibly make it good when Yudkowsky's dath ilan does it?
 
-We get a suggestion of something like the psychic plague scenario when Keltham [says that](https://glowfic.com/replies/1813016#reply-1813016) ordinary dath ilani are "told that a false analogy is getting a pessimized message from aliens with unshattered prophecy, that was allowed to spread in an untracked way, resulting in everything needing to be causally screened off, but that this is not what actually happened."[^pessimized-message-explanation]
+We get a suggestion of something like the psychic plague scenario when Keltham [says that](https://glowfic.com/replies/1813016#reply-1813016) ordinary dath ilani are "told that a false analogy is getting a pessimized message from aliens with unshattered prophecy, that was allowed to spread in an untracked way, resulting in everything needing to be causally screened off, but that this is not what actually happened." That is, imagine that powerful aliens could search the vast space of possible messages and pick the one with the most damaging effects—for example, because they have a hypercomputer and can simulate your entire world and the detailed consequences of any message. Doing your best to defend against that nightmare scenario might involve trying to causally isolate yourself from the message's effects as thoroughly as possible, rather than only censoring the message itself, because the aliens' damage-maximization computation could have taken second-order effects into account: it's not just a hyper-optimized string that somehow hurts people who read it; it's hyper-hyper-optimized such that the aliens have computed that the specific people who interact with the specific people who read it end up getting hurt in ways that would seem extremely improbable if not for the damage-argmaxing hypercomputation premise.
 
-[^pessimized-message-explanation]: That is, imagine that powerful aliens could search the vast space of possible messages and pick the one with the most damaging effects—for example, because they have a hypercomputer and can simulate your entire world and the detailed consequences of any message. Doing your best to defend against that nightmare scenario might involve trying to causally isolate yourself from the message's effects as thoroughly as possible, rather than only censoring the message itself, because the aliens' damage-maximization computation could have taken second-order effects into account: it's not just a hyper-optimized string that somehow hurts people who read it; it's hyper-hyper-optimized such that the aliens have computed that the specific people who interact with the specific people who read it end up getting hurt in ways that would seem extremely improbable.
+The analogy is unsatisfying, because, as Keltham says, that's not what actually happened. 
+
+But given that there aren't any hostile aliens with a hypercomputer
+
+
 
 [TODO: this seems unsatisfying; if it's not what happened, then it doesn't justify the history screen. Footnote about acausal extortion, and the reasons why you wouldn't want to explain an attack if it worked.]
 
@@ -198,6 +202,24 @@ Comparisons to other possible non-practicable minority sexualities may be instru
 Or consider how our Society handles pedophilia. This is a sexuality that we do not want to be practiced, so we stigmatize it and criminalize its practice. We do not censor the concept. Given that the tendency exists (and is not merely a cultural self-fulfilling prophecy that wouldn't exist if it weren't named), it's better to have a concept about it that can be reasoned about, rather than a blank spot on our map. Imagine a young man noticing he's attracted to children—or for that matter, an abused child—having _no idea what was happening to them_, because Society's benevolent censors decided that it was better that people not have concepts for this aspect of reality. Is that going to end well? How do you get help for a problem you're not supposed to have a word for?
 
 ]
+
+
+### The Kitchen Knife Portrayal Semiconspriacy
+
+[TODO—
+
+     * Word of God says, "there's also a deliberate semiconspiracy whereby movies make standard kitchen knives look much deadlier and easier to wield than they actually are, so that people who suddenly go nuts won't improvise much more dangerous weapons than that"
+     * "too nuts to see past cached thoughts" presupposes a specific model of mental illness that I think is importantly backwards; while I was psychotic, my problem was the _opposite_ of not being able to "see past cached thoughts": on the contrary, I was having _lots_ of new ideas that I had never thought of before (<http://zackmdavis.net/blog/2017/02/cognitive-bayesian-therapy-i/>), and would never have thought of in my normal state—it's just that, after I got some sleep, I decided that all of my new ideas were clearly false, _which is why_ we call the psychotic state "crazy", and the normal state "sane".
+         * You can't leak to the general public without leaking to crazy people. Where do you think they come from?
+     * the mechanism by which the plan positively contributes to the goal, is deception: the plan works _because_ if people who want to commit violence have _less accurate beliefs_ about how to effectively commit violence, they will be less effective at their goal of committing violence.
+     * If you were just trying to reduce murders, is this hte plan you would pick? Obviously not. (Think about how you would solve the problem "on Earth"!) Making it easier to commit people is a much more direct mechanism. The algorithm that promoted the movie-misportrayal to your attention is one that favors deception.
+         * "It's targeted at crazy people" excuse suggests that it's OK to lie to people you've labeled as crazy. But Yudkowsky infamously says this about all Earthlings. What should we infer about whether we should trust him?
+     * "i presume ilani who notice the trope also then deduce the obvious consequence of the trope"
+         * If anything, "there's a deliberate conspiracy to mislead people about the difficulty of murder by stabbing" is the kind of thought that someone is _more likely_ to have as a paranoid delusion than otherwise! It's as if dath ilan is an exotic environment where mind-states that are tuned to hypothesize conspiracies everywhere are _adaptive_, in contrast to how on Earth, people who see conspiracies everywhere are wrong.
+         * this is correlated insanity that loves clever deceptions, not actually being smart and doing a neutral policy search
+     * A much larger cost is the frustration of ornery, nitpicky nerds who _want realistic fiction_, and don't want their favorite artform perverted to _manipulate extremely rare criminal-insanity cases_. Earth has Andy Weir fans and Greg Egan fans! When Andy Weir or Greg Egan sit down to write a novel or a screenplay, they are trying to paint a picture of _a world that makes sense_. They are not trying to manipulate rare social outcomes. Is that that kind of respect-for-reality just _not a thing_ in dath ilani art? Are they so uniformly, monomanically obsessed with trolling their perceived inferiors, that the voice of, "Knives Don't Actually Work That Way; Knives Don't Actually Work That Way _Even When Saying That Out Loud Increases Murders_; Knives Don't Actually Work That Way _Even When a Prediction Market Says That Saying That Out Loud Increases Murders_", has no power in the movie industry whatsoever?
+]
+
 
 ## 
 

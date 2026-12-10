@@ -1,3 +1,85 @@
+The sheer state of things in the current year: the world's leading rationality forum banned its most rigorous critic, for reasons that—well, I don't believe the stated reasons. In my latest, I investigate (and condemn) in exhaustive, exhaustive detail: https://www.lesswrong.com/posts/HaH9mTdKt8pcNAtYn/comment-on-banning-said-achmiz
+
+
+----
+
+reply to Ngo: https://www.lesswrong.com/posts/98sCTsGJZ77WgQ6nE/banning-said-achmiz-and-broader-thoughts-on-moderation?commentId=bbpQcG4x4aECYQGrN
+
+When you say that it seems like an extremely reasonable decision, do you mean that you personally vouch for the soundness of the reasoning in the announcement, or are you [deferring](https://www.lesswrong.com/posts/ksBcnbfepc4HopHau/dangers-of-deference) to Habryka's apparent effort and thoughtfulness? (When you say "I personally have had few problems with Said, but", that makes it sound like you're deferring, rather than enthusiastically supporting the ban on the merits independently of your loyalty to Habryka.)
+
+The distinction is critical when you're calling for similar future decisions to be made with less effort! If you're confident that that the decision is extremely reasonable because you personally checked, then it makes sense to recommend spending less effort next time, but if you're deferring, I think you should be much more worried that you were mistaken to defer!
+
+As it happens, I don't think this was a reasonable decision at all, as I explain in detail in [a new commentary post](https://www.lesswrong.com/posts/HaH9mTdKt8pcNAtYn/comment-on-banning-said-achmiz). If you're vouching for the ban reasoning, that implies that you disagree with me quite a lot, and I'd be grateful if you could spare the time to tell me what I'm getting wrong in the comments. On the other hand, if you're deferring, I wonder whether my objection holds enough weight to give you any pause?
+
+------
+
+[reply to Nesov: https://www.lesswrong.com/posts/98sCTsGJZ77WgQ6nE/banning-said-achmiz-and-broader-thoughts-on-moderation?commentId=ozuea5btTp6zCneiu]
+
+> in a way that strongly annoys some people for essentially superficial reasons. And he's being either persistently oblivious or illegibly principled in how that keeps happening, in ways that seem eminently avoidable by adjusting how he's talking at a superficial level, without impacting any substantive points he's making
+
+Speaking as the sole surviving member of [what you once called an endangered species](https://www.lesswrong.com/posts/9DhneE5BRGaCS2Cja/moderation-notes-re-recent-said-duncan-threads?commentId=LpEnGEmgrAXK5joLG), I don't think the principle is that illegible, and I don't think superficial changes would have worked.
+
+As an example of what an actually superficial conflict over writing style would look like, I'm probably not the only one who's annoyed that Vaniver spells _though_ as _tho_, but there's no coalition demanding him to adopt standard English orthography or be deposed. No one wants to do that, because that would be petty, and it would be pretty precisely because it's superficial: both the standard and reformed spellings mean the same thing.
+
+In contrast, the reason people wanted Achmiz to write words that convey a different tone is because the different words would have a different meaning. The kind of people who would make that demand wouldn't be satisfied with mere compliance, [because it would be easy to infer that Achmiz was only saying what was demanded of him as the price of being allowed to speak at all](https://www.lesswrong.com/posts/pC74aJyCRgns6atzu/meta-discussion-from-circling-as-cousin-to-rationality?commentId=g6vrAMkHmCHTRa4C2)
+
+If they don't want compliance, what do they want? That's a harder puzzle. I present my theory [in §VI.3 of my new commentary post](https://www.lesswrong.com/posts/HaH9mTdKt8pcNAtYn/comment-on-banning-said-achmiz#The_Real_Rule_Is_to_Cover_for_the_Ingroup).
+
+------
+
+
+
+
+
+
+
+-----
+
+In a new commentary post, I explain why in detail, covering Achmiz's rare value as a non-sycophantic commenter (§I), that the ban contradicts the announcement's stated commitments to intellectual excellence (§II.1) and against reputation-protection norms (§II.2), that the ban reneges on previous positioning of _Less Wrong_ as a centralized home for the rationalist community (§II.3), that the evidence offered for the ban rests on misrepresenting Achmiz's comments (§III.1), his stance on obligations to reply (§III.3), and alleged author complaints against Achmiz (§III.2), and that the ban was unnecessary given the existing site functionality for authors to ban users from their posts (§IV.1).
+
+If you're not just deferring to apparent effort and thoughtfulness, the natural inference is that you disagree with me on some or all of that? I would be most grateful if you could spare the time to tell me why.
+
+-----
+
+
+
+
+
+
+
+
+
+
+ intellectual merit 
+
+
+
+
+
+
+
+
+
+----
+
+Does your 
+
+
+
+> don't make me comfortable with "we banned this person from the rationality forum for being annoyingly critical"
+
+Indeed! At some point one must wonder: if the meta-level approach you followed brought you to this, of what use was the meta-level approach?
+
+
+
+
+
+
+
+
+
+-----
+
 
 TODO— Ngo and Wentworth
 
@@ -85,15 +167,7 @@ That's almost right, except that I don't think such cowardice is an immutable fe
 
 ----
 
-[reply to Nesov: https://www.lesswrong.com/posts/98sCTsGJZ77WgQ6nE/banning-said-achmiz-and-broader-thoughts-on-moderation?commentId=ozuea5btTp6zCneiu]
 
-> in a way that strongly annoys some people for essentially superficial reasons. And he's being either persistently oblivious or illegibly principled in how that keeps happening, in ways that seem eminently avoidable by adjusting how he's talking at a superficial level, without impacting any substantive points he's making
-
-I don't think the principle is that illegible, and I don't think superficial changes would have appeased his persecutors.
-
-As an example of what an actually superficial conflict over writing style would look like, I'm probably not the only one who's annoyed that Vaniver spells _though_ as _tho_, but there's no coalition demanding him to adopt standard English orthography or be deposed. No one wants to do that, because that would be petty, and it would be pretty precisely because it's superficial: both the standard and reformed spellings mean the same thing.
-
-In contrast, the reason people wanted Achmiz to write words that convey a different tone is because the different words would have a different meaning. The kind of people who would make that demand wouldn't be satisfied with mere compliance, [because it would be easy to infer that Achmiz was only saying what was demanded of him as the price of being allowed to speak at all](https://www.lesswrong.com/posts/pC74aJyCRgns6atzu/meta-discussion-from-circling-as-cousin-to-rationality?commentId=g6vrAMkHmCHTRa4C2) These people don't want compliance. They want submission.
 
 ----
 
