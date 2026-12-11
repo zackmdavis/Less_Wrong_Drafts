@@ -239,7 +239,6 @@ Or consider how our Society handles pedophilia. This is a sexuality that we do n
 [TODO—
  * counterargument: you presumably have the option to move to Infoharzardville
  * dath ilani free speech activists, with their eloquent manifestos arguing that Civilization would be better off coordinating on maps that reflect the territory, rather than coordinating to be a Keeper-managed zoo? (They _had_ to exist: in a medianworld centered on Yudkowsky, there are going to be a few weirdos who are +2.5 standard deviations on "speak the truth, even if your voice trembles" and −2.5 standard deivations on love of clever plots; this seems less weird than negative utilitarians, who were [established to exist](https://www.glowfic.com/replies/1789623#reply-1789623).)
- * (the kitchen knives thing can go here)
 ]
 
 ## Conclusion
@@ -248,23 +247,3 @@ Or consider how our Society handles pedophilia. This is a sexuality that we do n
  * the dath ilan mythos is interesting fiction as Coordination World, people who fall for the eliezera racial superiority bluster really ought to read some sort of book about critical thinking
 ]
 
-> And now consider that the entirety of category (a) simply does not apply to dath ilan.
-https://www.datasecretslox.com/index.php/topic,12846.msg610992.html#msg610992
-
-
-https://glowfic.com/replies/1813137#reply-1813137
-
-
-https://x.com/ESYudkowsky/status/1669776786593583104
-> It's so that Thellim and Keltham don't instantly decode fantasy-medieval societies on arrival.  There's a backrationalization for it within the context of dath ilan, and it's a clever one, but I would strongly bet against Real Dath Ilan actually doing that.
-
-
-https://discord.com/channels/936151692041400361/954750671280807968/1386692064686772325
-> [archeology is] Flat out not done.  They've deduced hunter gatherers just from reverse engineering their own psychology, not from archaeology of specific sites.
-
-
-https://discord.com/channels/936151692041400361/954750671280807968/1391523956053377087
-> indeed, that part is just decanonized now; that was "eliezer didn't invent all his stuff and just took it from a world with an alien culture and maybe +1sd" rather than "average child of dath ilan raised in Earth on causal decision theory will invent LDT from scratch".
-
-https://x.com/allTheYud/status/2092381508262891960
-> Now of course Earth is not dath ilan and of course the Earthlings are constantly tripping over themselves and not always innocently.  But the Vassar agenda, I would predict sight unseen, is to get you emotionally stuck on this fact and cultivating a sense of betrayal about it.

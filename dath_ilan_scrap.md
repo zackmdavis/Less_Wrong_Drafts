@@ -332,3 +332,26 @@ the bioweapons accusation is unhinged, but the problem with secrecy is, I don't 
 Things to ask the chatrooom—
  * where was the tag about Carissa not believing that people would be so obedient to obey the cities
 
+
+
+
+> And now consider that the entirety of category (a) simply does not apply to dath ilan.
+https://www.datasecretslox.com/index.php/topic,12846.msg610992.html#msg610992
+
+
+https://glowfic.com/replies/1813137#reply-1813137
+
+
+https://x.com/ESYudkowsky/status/1669776786593583104
+> It's so that Thellim and Keltham don't instantly decode fantasy-medieval societies on arrival.  There's a backrationalization for it within the context of dath ilan, and it's a clever one, but I would strongly bet against Real Dath Ilan actually doing that.
+
+
+https://discord.com/channels/936151692041400361/954750671280807968/1386692064686772325
+> [archeology is] Flat out not done.  They've deduced hunter gatherers just from reverse engineering their own psychology, not from archaeology of specific sites.
+
+
+https://discord.com/channels/936151692041400361/954750671280807968/1391523956053377087
+> indeed, that part is just decanonized now; that was "eliezer didn't invent all his stuff and just took it from a world with an alien culture and maybe +1sd" rather than "average child of dath ilan raised in Earth on causal decision theory will invent LDT from scratch".
+
+https://x.com/allTheYud/status/2092381508262891960
+> Now of course Earth is not dath ilan and of course the Earthlings are constantly tripping over themselves and not always innocently.  But the Vassar agenda, I would predict sight unseen, is to get you emotionally stuck on this fact and cultivating a sense of betrayal about it.
