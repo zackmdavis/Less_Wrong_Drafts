@@ -94,7 +94,9 @@ This isn't very satisfying. There aren't any aliens with hypercomputers in conta
 
     This speculation seems too galaxy-brained to take seriously in a [Watsonian](https://tvtropes.org/pmwiki/pmwiki.php/Main/WatsonianVersusDoylist) sense, rather than as a Doylist casuistry to rationalize the history screen: "knowing things is useful" is a more robust rationality precept than whatever specific story about how acausal negotiation works that would recommend this particular mitigation.
 
-For one, dath ilan's eugenics program is to optimize for intelligence even more than it already does. That makes sense: smarter alignment researchers have a better shot at solving the problem. For another, restrictions on the manufacture of computers are imposed. That makes sense: if computer hardware were too capable and easily available before alignment researchers had the [serial time](https://www.lesswrong.com/posts/FS6NCWzzP8DHp4aD4/do-earths-with-slower-economic-growth-have-a-better-chance) to think the problem through, that would increase the risk of accidentally unleashing an unaligned intelligence explosion. For another, digital surveilance is imposed. That makes sense: Governance would want to know about any rogue AGI projects, so they can be shut down by force.
+For one, dath ilan's eugenics[^heritage-optimization] program is to optimize for intelligence even more than it already does. That makes sense: smarter alignment researchers have a better shot at solving the problem. For another, restrictions on the manufacture of computers are imposed. That makes sense: if computer hardware were too capable and easily available before alignment researchers had the [serial time](https://www.lesswrong.com/posts/FS6NCWzzP8DHp4aD4/do-earths-with-slower-economic-growth-have-a-better-chance) to think the problem through, that would increase the risk of accidentally unleashing an unaligned intelligence explosion. For another, digital surveilance is imposed. That makes sense: Governance would want to know about any rogue AGI projects, so they can be shut down by force.
+
+[^heritage-optimization]: The text says "hertiage optimization", which is eight syllables, but dath ilan's default language of Baseline is said to adhere to the information-theoretic necessity of assigning short codes to more common concepts. Given the prominence of the topic in dath ilani affairs, I'm imagining that the three-syllable "eugenics" is a less clunky translation and that Yudkowsky just can't say "eugenics" due to real-world political constraints.
 
 [And then we get this](https://www.glowfic.com/replies/1612939#reply-1612939):
 
@@ -168,36 +170,45 @@ The story of Keltham's sexuality provides another case study on dath ilani Civil
 
 The naïve utilitarian case for the coverup is straightforward. There aren't enough masochists to go around. People with a latent inclination towards sadism are better off not being self-aware about it, because if they knew what they wanted, they would feel sad about not being able to have it.
 
-The non-naïve utilitarian case is less straightforward, when you consider the second-order effects of censoring information about psychology. The existence of sadism and masochism are facts about the world that you would expect to be mentioned in the sexuality section of psychology textbooks. If dath ilan is censoring real conditions from its psychology textbooks in order to avoid emotional harm to people with those conditions, that's a constraint on the extent to which their Society can be in touch with reality.
+The non-naïve utilitarian case is less straightforward, when you consider the second-order effects of censoring information about psychology. The existence of sadism and masochism are facts about the world that you would expect to be mentioned in the sexuality section of psychology textbooks. If dath ilan is censoring real conditions from its psychology textbooks in order to avoid emotional harm to people with those conditions, that's [a constraint on the extent to which their Society can be in touch with reality](https://www.readthesequences.com/Entangled-Truths-Contagious-Lies). Keltham thought that evolutionary psychology ruled out the possibility of masochists; hiding their existence left him with a false scientific understanding, not just the absence of one arbitrary fact.
 
-Again, [facts are connected to each other](https://www.lesswrong.com/posts/wyyfFfaRar2jEdeQK/entangled-truths-contagious-lies), which both
+Further complicating the non-naïve utilitarian case are all the other costs of recursive censorship you'd have to do to keep the secret. For example, is everyone else who would benefit from being able to reason about the concepts supposed to self-censor for the benefit of people like Keltham? In real life, many members of sexual minorities have a revealed preference to not stay "in the closet" about such an important aspect of their lives; are such self-expression needs absent in the eliezera? Maybe dath ilan is sufficiently good at coordination that self-aware sadists who would prefer to not be in the closet get compensated for their silence, but how does the negotiation work when the people the deal allegedly benefits don't know about it?
+
+I say "allegedly" benefits because it's not at all clear that censoring concepts _is_ in the interest of unpaired sadists like Keltham, for the very general reason that knowledge is useful for solving problems. It would be one thing if BDSM orientations were a self-fulfilling propehecy that wouldn't exist in the absence of concepts to describe it. In that case, censoring the concept would be like preventing the manufacture of an addictive drug: you can't miss the drug if no one invents it in the first place. But the text seems to suggest that "obligate sadism" is a real psychological condition that already exists.
+
+Given that it exists, the people with the condition are probably going to be in a better position to deal with their problems if they know that they have it.
+
+Being disposed to want something that you probably can't have isn't 
+
+
+
+[^bdsm-eugenics]
+
+[^bdsm-eugenics]: What is the eugenics program's plan to mitigate this problem in future generations: to what extent are they going to try to breed more masochists, or fewer sadists? Keltham might have an interest in whether his sexual neurotype is slated to be retired (genocided), but he can't advocate for an interest that he's not supposed to know about.
 
 
 
 [TODO—
-  * They do manage to censor sex information for children, but "age" is a Schelling cateogry in human Society; you can limit epistemic damage somewhat
 
- * What about the costs of all the other recursive censorship you'd have to do to keep the secret? (If a biography mentioned masochism in passing along with many other traits of the subject, you'd need to either censor the paragraphs with that detail, or censor the whole book. Those are real costs, even under a soft-censorship regime where people can give special consent to access "Ill Advised" products.) Maybe latent sadists could console themselves with porn if they knew, or devote their careers to making better sex robots, just as people on Earth with non-satisfiable sexual desires manage to get by. (I _knew some things_ about this topic.) What about dath ilan's heritage optimization (read: eugenics) program? Are they going to try to breed more masochists, or fewer sadists, and who's authorized to know that? And so on.
-
-  * transsexualism example
+ * Maybe latent sadists could console themselves with porn if they knew, or devote their careers to making better sex robots, just as people on Earth with non-satisfiable sexual desires manage to get by. (I _knew some things_ about this topic.) 
 
    * "They're better off not knowing about masochists that they can't have" disregards other ways of dealing with it: fantasy, porn, inventing in better sex robots, implications for eugenic policy ...
 
-* Difficulties of recursive censorship; do the people who can afford it have to stay in the closet for the benefit of people like Keltham? You could claim that they're so good at coordinating that they negotiated this, but how does the negotiation work when the people the deal allegedly benefits don't know about it?
-
   * Word of God talks about "affording" a masochist—suggesting not just that classism and sex work are legal, but institutionalized??
 
-  * the empirical setting of probabilities and utilities just happening to settle such that ignorance is the best policy
-
-  * Keltham thought evolutionary psychology ruled out the possibility of masochists; 
-
-  * It would be one thing if BDSM orientation was a self-fulfilling propehecy. You can't miss an addictive drug. The text seems to suggest that "obligate sadism" is a real thing that already exists. It's not analogous to a drug that you can't miss if no one ever invents it.
 
 Comparisons to other possible non-practicable minority sexualities may be instructive on the perils of deleting concepts. Imagine a world where homosexuality couldn't be safely practiced because [an engineered plague made it amount to certain death](https://www.gregegan.net/MISC/MORAL/Moral.html). Would we then approve of censoring the concept itself, forbidding the knowledge that same-sex attraction was ever a thing? And homosexuality has other correlates. [(The stereotypes of masculine lesbians and feminine gay men are empirically grounded.)](/papers/lippa-gender-related_traits_in_gays.pdf) Given the plague, would it be better not to notice the clusters—for gay people to possibly be left with some vague sense that there's something not normal about them, and not have a concept to name it?
 
-Or consider how our Society handles pedophilia. This is a sexuality that we do not want to be practiced, so we stigmatize it and criminalize its practice. We do not censor the concept. Given that the tendency exists (and is not merely a cultural self-fulfilling prophecy that wouldn't exist if it weren't named), it's better to have a concept about it that can be reasoned about, rather than a blank spot on our map. Imagine a young man noticing he's attracted to children—or for that matter, an abused child—having _no idea what was happening to them_, because Society's benevolent censors decided that it was better that people not have concepts for this aspect of reality. Is that going to end well? How do you get help for a problem you're not supposed to have a word for?
+  * transsexualism example
+
+Or consider how the real world handles pedophilia. This is a sexuality that we do not want to be practiced, so we stigmatize it and criminalize its practice. We do not censor the concept. Given that the tendency exists (and is not merely a cultural self-fulfilling prophecy that wouldn't exist if it weren't named), it's better to have a concept about it that can be reasoned about, rather than a blank spot on our map. Imagine a young man noticing he's attracted to children—or for that matter, an abused child—having _no idea what was happening to them_, because Society's benevolent censors decided that it was better that people not have concepts for this aspect of reality. Is that going to end well? How do you get help for a problem you're not supposed to have a word for?
+
+
+
+  * the empirical setting of probabilities and utilities just happening to settle such that ignorance is the best policy
 
 ]
+
 
 
 ### The Kitchen Knife Portrayal Semiconspriacy
