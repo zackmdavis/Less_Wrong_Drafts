@@ -2,7 +2,7 @@
 
 > All should be laid open to you without reserve, for there is not a truth existing which I fear, or would wish unknown to the whole world.
 >
-> —Thomas Jefferson, earthling
+> —Thomas Jefferson, Earthling
 
 ## Introduction
 
@@ -10,7 +10,7 @@ Eliezer Yudkowsky's fiction about the world of dath ilan (capitalization _sic_) 
 
 [^medianworlds]: You might think that the thought experiment of imagining what someone's medianworld is like would only be interesting for people who are "weird" in our own world, thinking that our world is a medianworld for people who are normal in our world. But [in high-dimensional spaces, _most_ of the probability-mass is concentrated in a "shell" some distance around the mode](http://unremediatedgender.space/2021/May/sexual-dimorphism-in-the-sequences-in-relation-to-my-gender-problems/#typical-point), because even though the per-unit-hypervolume probability density is greatest at the mode, there's vastly more (hyper)volume in the space around it. The upshot is that typical people are atypical along many (idiosyncratic) dimensions, so normies can play the medianworld game, too. (Or they could, if the normies of our world were into worldbuilding.)
 
-Dath ilan and the eliezera's[^eliezera] alleged superiority to all real-world humans is a recurring theme in the late Yudkowsky corpus. In the fictional canon, it's a focus of the story ["But Hurting People is Wrong"](https://www.glowfic.com/posts/4508), but even when not discussing fiction, Yudkowsky often makes sneering comments about "Earth" or "earthlings", apparently meant to disparage all actually existing humans for not living up to his fiction.[^sneers]
+Dath ilan and the eliezera's[^eliezera] alleged superiority to all real-world humans is a recurring theme in the late Yudkowsky corpus. In the fictional canon, it's a focus of the story ["But Hurting People is Wrong"](https://www.glowfic.com/posts/4508), but even when not discussing fiction, Yudkowsky often makes sneering comments about "Earth" or "Earthlings", apparently meant to disparage all actually existing humans for not living up to his fiction.[^sneers]
 
 [^eliezera]: The convention in discussions of the dath ilan mythos seems to be that the "dath ilani" are a nationality, but the "eliezera" are the race that dath ilani people belong to. I will generally use _dath ilani_ to describe people from dath ilan, but use _eliezera_ when discussing distinctive predispositions (traits which would presumably be stable across alternative histories of dath ilan) that distinguish the eliezera from real-world populations.
 
@@ -90,7 +90,7 @@ We get a suggestion of something like the psychic plague scenario when Keltham [
 
 This isn't very satisfying. There aren't any aliens with hypercomputers in contact with dath ilan, so the question of what could possibly justify the history screen remains. Other than the "false analogy", the text seems basically uninterested in answering it (or convincing readers or non-Keepers that they're somehow better off not knowing).[^pessimized] In "But Hurting People Is Wrong", we [learn of the birth of modern dath ilan](https://www.glowfic.com/replies/1612932#reply-1612932), when the Keepers noticed the AGI alignment problem and propose strict policy measures aimed at surviving the challenge.
 
-[^pessimized]: One could speculate that the "pessimized message from aliens" analogy is alluding to the possibility of some sort of acausal bargaining failure: if dath ilan's ASI project is causally severed from its past, maybe that somehow makes it harder for simulations of people in the past to be used as hostages by an adversary, because the details of dath ilan's past would be less pinned down by simulations of dath ilan's ASI?—in effect putting the "psychic plague" on the _present_ side of the causal screen, which is there to protect people in the _past_. (Present-day dath ilan can't be screened off from the ASI project because they're the project's supply chain.)
+[^pessimized]: One could speculate that the "pessimized message from aliens" analogy is alluding to the possibility of some sort of acausal bargaining failure: if dath ilan's ASI project is causally severed from its past, maybe that somehow makes it harder for simulations of people in the past to be used as hostages by an adversary, because the details of dath ilan's past would be less pinned down by simulations of dath ilan's ASI?—in effect putting the "psychic plague" on the _present_ side of the causal screen, which is there to protect people in the _past_. Present-day dath ilan can't be screened off from the ASI project because they're the project's supply chain.
 
     This speculation seems too galaxy-brained to take seriously in a [Watsonian](https://tvtropes.org/pmwiki/pmwiki.php/Main/WatsonianVersusDoylist) sense, rather than as a Doylist casuistry to rationalize the history screen: "knowing things is useful" is a more robust rationality precept than whatever specific story about how acausal negotiation works that would recommend this particular mitigation.
 
@@ -110,7 +110,7 @@ Is it that the Singularity is so important, the stakes so massive, that [no cost
 
 But the word choices make it seem like that's not what's going on. "So long as they were doing all that anyways, they might as well" is not the language of a tough-minded utilitarian who understands the gravity of the crimes they're about to commit, but is determined to proceed [for the good of the many](https://tvtropes.org/pmwiki/pmwiki.php/Main/TheNeedsOfTheMany). "So long as they were doing all that anyways, they might as well" is the language of someone who's never considered that what they're about to do might be a crime, that [people knowing things has benefits as well as costs](http://benjaminrosshoffman.com/humility-argument-honesty/).
 
-It would be remiss not to consider a [Doylist rather than Watsonian](https://tvtropes.org/pmwiki/pmwiki.php/Main/WatsonianVersusDoylist) interpretation of the history screen. Word of God states that one reason for the history screen is that it makes a better story for dath ilani isekai protagonists to be ignorant of historical ways of life; it's more interesting to watch Keltham encounter a medieval monarchy if he doesn't know what a queen is.[^wog-history-screen]
+It would be remiss not to consider a [Doylist rather than Watsonian](https://tvtropes.org/pmwiki/pmwiki.php/Main/WatsonianVersusDoylist) interpretation of the history screen. Word of God states that one reason for the history screen is that it makes a better story for dath ilani _isekai_ protagonists to be ignorant of historical ways of life; it's more interesting to watch Keltham encounter a medieval monarchy if he doesn't know what a queen is.[^wog-history-screen]
 
 [^wog-history-screen]: Although Word of God further clarifies, "I wouldn't say [the history Screen is] _just_ a plot device and I can see the real dath ilan doing it; Earth definitely shouldn't bother considering it, though." Eliezer Yudkowsky. Discord message to Eliezerfic server, #dath-ilan channel, 22 February 2024.
 
@@ -157,6 +157,8 @@ Is it okay because the idea of humanoid aliens walking around in real life is su
 
 The narrator soon tells us that [Exception Handling deliberately does things that wouldn't otherwise make sense in order to make it harder to understand what's actually going on in Civilization](https://glowfic.com/replies/1860955#reply-1860955) (presumably, in order to protect the secret ASI alignment project). But this is in tension with the potential rationale that no one is really being fooled. Even if very few dath ilani take the "Sparashki are real" ruse literally, it's still portrayed as successfully "kicking up epistemic dust": if it were really the case that no one was being fooled about anything, then Exception Handling wouldn't have a strategic reason to do it.
 
+Similar to how [real-world liars don't think of themselves as dishonest](https://www.lesswrong.com/posts/YptSN8riyXJjJ8Qp8/maybe-lying-can-t-exist), attempts to narratize dath ilan's deception and gaslighting of non-Keepers as "not lying" seem more like a [nearest unblocked strategy](https://arbital.greaterwrong.com/p/nearest_unblocked) to [end run around a deontological constraint against "lying"](https://www.lesswrong.com/posts/MN4NRkMw7ggt9587K/firming-up-not-lying-around-its-edge-cases-is-less-broadly); it's not something anyone would say if they cared about shared maps being accurate.
+
 Later in the story, we see the thoughts of a Keeper, Rittaen, who talks to Merrin. We're told that the discipline of modeling people mechanistically rather than [through empathy](https://www.lesswrong.com/posts/NLMo5FZWFFq652MNe/sympathetic-minds) is restricted to Keepers to prevent the risk of ["turning into an exceptionally dangerous psychopath"](https://glowfic.com/replies/1862201#reply-1862201). Rittaen [uses his person-as-machine Sight](https://glowfic.com/replies/1862204#reply-1862204) to infer that Merrin was biologically predisposed to learn to be afraid of having too much status.
 
 Notwithstanding that Rittaen can be Watsonianly assumed to have detailed neuroscience skills that the author Doylistically doesn't know how to write, the assertion that _knowing too much about psychology_ is dangerous says something about dath ilan. The explanation of Merrin's psychology that we do see isn't dangerous. (I read it, and I haven't become a psychopath.) I think a culture that shared the values of _Overcoming Bias_ readers in 2008 would consider that knowledge something _Merrin herself should be clued into_. Not dath ilan, though. "It's not [Rittaen's] place to meddle just because he knows Merrin better than Merrin does," we're told. But apparently it _is_ the place of everyone else who can see Merrin's shyness to form the Ordinary Merrin Conspiracy, to keep her from knowing herself?
@@ -172,43 +174,37 @@ The naïve utilitarian case for the coverup is straightforward. There aren't eno
 
 The non-naïve utilitarian case is less straightforward, when you consider the second-order effects of censoring information about psychology. The existence of sadism and masochism are facts about the world that you would expect to be mentioned in the sexuality section of psychology textbooks. If dath ilan is censoring real conditions from its psychology textbooks in order to avoid emotional harm to people with those conditions, that's [a constraint on the extent to which their Society can be in touch with reality](https://www.readthesequences.com/Entangled-Truths-Contagious-Lies). Keltham thought that evolutionary psychology ruled out the possibility of masochists; hiding their existence left him with a false scientific understanding, not just the absence of one arbitrary fact.
 
-Further complicating the non-naïve utilitarian case are all the other costs of recursive censorship you'd have to do to keep the secret. For example, is everyone else who would benefit from being able to reason about the concepts supposed to self-censor for the benefit of people like Keltham? In real life, many members of sexual minorities have a revealed preference to not stay "in the closet" about such an important aspect of their lives; are such self-expression needs absent in the eliezera? Maybe dath ilan is sufficiently good at coordination that self-aware sadists who would prefer to not be in the closet get compensated for their silence, but how does the negotiation work when the people the deal allegedly benefits don't know about it?
+Further complicating the non-naïve utilitarian case are all the other costs of recursive censorship you'd have to do to keep the secret. For example, is everyone else who would benefit from being able to reason about the concepts supposed to self-censor for the benefit of people like Keltham? In real life, many members of sexual minorities have a revealed preference to not stay "in the closet" about such an important aspect of their lives; are such self-expression needs absent in the eliezera? Maybe dath ilan is sufficiently good at coordination that self-aware sadists who would prefer to not be in the closet get compensated for their silence, but how does the negotiation work when the people the deal allegedly benefits don't know about it?[^bdsm-eugenics]
 
-I say "allegedly" benefits because it's not at all clear that censoring concepts _is_ in the interest of unpaired sadists like Keltham, for the very general reason that knowledge is useful for solving problems. It would be one thing if BDSM orientations were a self-fulfilling propehecy that wouldn't exist in the absence of concepts to describe it. In that case, censoring the concept would be like preventing the manufacture of an addictive drug: you can't miss the drug if no one invents it in the first place. But the text seems to suggest that "obligate sadism" is a real psychological condition that already exists.
+[^bdsm-eugenics]: The problem generalizes to any number of other scenarios in which people have interests that they can't advocate for from a position of ignorance. For example, what is the eugenics program's plan to mitigate the the S/M frequency mismatch in future generations: to what extent are they going to try to breed more masochists, or fewer sadists? Keltham might have an interest in whether his sexual neurotype is slated to be retired/genocided, but he can't advocate for an interest that he's not supposed to know about.
 
-Given that it exists, the people with the condition are probably going to be in a better position to deal with their problems if they know that they have it.
+I say "allegedly" benefits because it's not at all clear that censoring concepts _is_ in the interest of unpaired sadists like Keltham, for the very general reason that knowledge is useful for solving problems. It would be one thing if BDSM orientations were a self-fulfilling prophecy that wouldn't exist in the absence of concepts to describe it. In that case, censoring the concept would be like preventing the manufacture of an addictive drug: you can't suffer from withdrawal of a drug that no one invents in the first place.
 
-Being disposed to want something that you probably can't have isn't 
+But Word of God confirms that "romantically obligate sadism" is a real psychological condition that already exists.[^wog-romantically-obligate-sadism] Given that it exists, and assuming eliezera psychology is anything like that of real-world humans, the people with the condition are going to be in a better position to deal with their associated problems if they know that they have it. It hurts to want something that you probably can't have, but the best solution is almost never to be prevented from developing the self-awareness to know what you want, because utility isn't binary: there are going to be better or worse ways to cope, and you can make better choices with knowledge rather than ignorance. Maybe unpaired sadists could console themselves with pornography, or devote their careers to making better sex robots, just as people on Earth with [unsatisfiable sexual desires](https://qwantz.com/index.php?comic=1049) manage to get by.
 
+[^wog-romantically-obligate-sadism]: "Keltham is a romantically obligate sadist. This is information that could've made him much happier if masochists had existed in sufficient supply; Civilization has no other obvious-to-me-or-Keltham reason to conceal it from him." Eliezer Yudkowsky. Discord message to Eliezerfic server, #dath-ilan channel, 29 November 2022.
 
+Word of God claims that "altruistic sadists would if-counterfactually-fully-informed prefer not to know, because Civilization is capped on the number of happy sadists. even if you can afford a masochist, which requires being very rich, you're buying them away from the next sadist to whom masochists were previously just barely affordable."[^wog-barely-affordable] Setting aside the oddly mercantile picture of dath ilani mating practices,[^mercantile-mating] the logical implication is that non-altruistic obligate sadists with high earning potential would prefer to know, because it's decision-relevant to whether they should try to become very rich! (If you know that your chances at romantic fulfillment depend on being very rich, that's a good reason to work hard and take risks, when you would otherwise choose a life of more leisure and less risk-taking.) By the same reasoning, we should expect that non-altruistic obligate sadists with low earning potential would also prefer to know, because it's decision-relevant to their optimal coping strategy. (If romantic fulfillment isn't in the cards for you, that's a reason not to invest in a marriage to a non-masochist that will ultimately disappoint both of you, or to scrimp and save for years for one night of bliss with a masochist sex worker whom you have no chance of seeing regularly.) As a less-altruistic-than-average dath ilani, there's a sense in which Keltham _should_ resent being kept in the dark.
 
-[^bdsm-eugenics]
+[^wog-barely-affordable]: Discord message to Eliezerfic server, #dath-ilan channel, [TODO: look up date]
 
-[^bdsm-eugenics]: What is the eugenics program's plan to mitigate this problem in future generations: to what extent are they going to try to breed more masochists, or fewer sadists? Keltham might have an interest in whether his sexual neurotype is slated to be retired (genocided), but he can't advocate for an interest that he's not supposed to know about.
+[^mercantile-mating]: We know that sex work is normal in dath ilan, implying that it's possible to buy time with a masochist, and it's logical to suppose that (as in the real world) women are _ceteris paribus_ more interested in rich men, but the "can afford" and "requires being very rich" language seems to suggest that women are primarily selling themselves to the highest bidder (such that it's not plausible for a suitor to outcompete a richer man by being more romantically compatible)? Maybe the the idea is that the extreme sadist:masochist ratio makes it such that masochistic women aren't losing much expected romantic match quality by restricting their attention to very rich sadists?
 
+Comparisons to other possible non-practicable minority sexualities may be instructive on the perils of deleting concepts. Imagine a world where homosexuality couldn't be safely practiced because [an engineered plague made it amount to certain death](https://www.gregegan.net/MISC/MORAL/Moral.html). Would we then approve of censoring the concept itself, forbidding the knowledge that same-sex attraction was ever a thing? And homosexuality has other correlates. [(The stereotypes of masculine lesbians and feminine gay men are empirically grounded.)](/papers/lippa-gender-related_traits_in_gays.pdf) Given the plague, would it be better not to notice the clusters—for gay people to possibly be left with some vague sense that there's something unusual about them, and not have a concept to name it?
 
+Or consider transsexualism. Hormone replacement therapy has deeply imperfect results (especially for MtFs who have already been through puberty), as do sex reassignment surgeries, which are also expensive. Would it be better if the existence of transsexuality were kept secret, and only rich and likely-to-pass gender-dysphoric people be discretely told that transitioning was an option?
 
-[TODO—
+The naïve utilitarian case is again straightforward: rich and attractive gender-dysphoric people get to live the dream (and [pass better in a Society where the possibility of someone being trans isn't in people's hypothesis space](https://unremediatedgender.space/2020/Dec/crossing-the-line/)), while the poor and physically unsuitable don't 
 
- * Maybe latent sadists could console themselves with porn if they knew, or devote their careers to making better sex robots, just as people on Earth with non-satisfiable sexual desires manage to get by. (I _knew some things_ about this topic.) 
-
-   * "They're better off not knowing about masochists that they can't have" disregards other ways of dealing with it: fantasy, porn, inventing in better sex robots, implications for eugenic policy ...
-
-  * Word of God talks about "affording" a masochist—suggesting not just that classism and sex work are legal, but institutionalized??
-
-
-Comparisons to other possible non-practicable minority sexualities may be instructive on the perils of deleting concepts. Imagine a world where homosexuality couldn't be safely practiced because [an engineered plague made it amount to certain death](https://www.gregegan.net/MISC/MORAL/Moral.html). Would we then approve of censoring the concept itself, forbidding the knowledge that same-sex attraction was ever a thing? And homosexuality has other correlates. [(The stereotypes of masculine lesbians and feminine gay men are empirically grounded.)](/papers/lippa-gender-related_traits_in_gays.pdf) Given the plague, would it be better not to notice the clusters—for gay people to possibly be left with some vague sense that there's something not normal about them, and not have a concept to name it?
-
-  * transsexualism example
+[TODO: the regime would be a utilitarian benefit, even if it had errors on e.g. poor but smart MtFs who _would_ work really hard to pay for surgery]
 
 Or consider how the real world handles pedophilia. This is a sexuality that we do not want to be practiced, so we stigmatize it and criminalize its practice. We do not censor the concept. Given that the tendency exists (and is not merely a cultural self-fulfilling prophecy that wouldn't exist if it weren't named), it's better to have a concept about it that can be reasoned about, rather than a blank spot on our map. Imagine a young man noticing he's attracted to children—or for that matter, an abused child—having _no idea what was happening to them_, because Society's benevolent censors decided that it was better that people not have concepts for this aspect of reality. Is that going to end well? How do you get help for a problem you're not supposed to have a word for?
 
 
-
+[TODO—
   * the empirical setting of probabilities and utilities just happening to settle such that ignorance is the best policy
 
 ]
-
 
 
 ### The Kitchen Knife Portrayal Semiconspriacy
@@ -233,11 +229,11 @@ Or consider how the real world handles pedophilia. This is a sexuality that we d
 ### Not All Alleged Infohazards Are Alike
 
 [TODO—
- * 
+ * movie spoilers and homework problems and nuclear/AI secrets, and threats, have an obvious rationale
 
 ]
 
-### Paying Someone to Keep Secrets From You Is Relevantly Similar to Doublethink From an Embedded Agency Perspective
+### Paying Someone to Keep Secrets From You Is Relevantly Similar to Doublethink
 
 [TODO—
  *
@@ -250,11 +246,22 @@ Or consider how the real world handles pedophilia. This is a sexuality that we d
 [TODO—
  * counterargument: you presumably have the option to move to Infoharzardville
  * dath ilani free speech activists, with their eloquent manifestos arguing that Civilization would be better off coordinating on maps that reflect the territory, rather than coordinating to be a Keeper-managed zoo? (They _had_ to exist: in a medianworld centered on Yudkowsky, there are going to be a few weirdos who are +2.5 standard deviations on "speak the truth, even if your voice trembles" and −2.5 standard deivations on love of clever plots; this seems less weird than negative utilitarians, who were [established to exist](https://www.glowfic.com/replies/1789623#reply-1789623).)
+ * weirdly inconsistent skepticism
 ]
 
-## Conclusion
+## Conclusion: If You Demand Keepers, Keepers Won't Help
 
 [TODO—
+
+you can't say "dath ilan has _too much_ rationality for humans to bear, we don't have infohazards that extreme on Earht" when I'm saying dath ilan is _worse_ than Earth along these dimensions
+
  * the dath ilan mythos is interesting fiction as Coordination World, people who fall for the eliezera racial superiority bluster really ought to read some sort of book about critical thinking
+
+Someone else said he was "pretty leery of 'ignore whether models are painful' as a principle, for Earth humans to try to adopt," and went on to offer some thoughts for Earth. I continued to maintain that it was ridiculous that we were talking of "Earth humans" as if there were any other kind—as if rationality in the Yudkowskian tradition wasn't something to aspire to in real life.
+
+Dath ilan [is _fiction_](https://www.lesswrong.com/posts/rHBdcHGLJ7KvLJQPk/the-logical-fallacy-of-generalization-from-fictional), I pointed out. Dath ilan _does not exist_. I thought it was a horrible distraction to try to see our world through Thellim's eyes and feel contempt over how much better things must be on dath ilan (which, to be clear, again, _does not exist_), when one could be looking through the eyes of an ordinary reader of Robin Hanson's blog in 2008 (the _real_ 2008, which _actually happened_), and seeing everything we've lost.
+
+[As it was taught to me then](https://www.lesswrong.com/posts/iiWiHgtQekWNnmE6Q/if-you-demand-magic-magic-won-t-help): if you demand Keepers, _Keepers won't help_.  If I'm going to be happy anywhere, or achieve greatness anywhere, or learn true secrets anywhere, or save the world anywhere, or feel strongly anywhere, or help people anywhere—I may as well do it _on Earth_.
+
 ]
 
