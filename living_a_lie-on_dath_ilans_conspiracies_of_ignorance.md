@@ -192,41 +192,20 @@ Word of God claims that "altruistic sadists would if-counterfactually-fully-info
 
 Comparisons to other possible non-practicable minority sexualities may be instructive on the perils of deleting concepts. Imagine a world where homosexuality couldn't be safely practiced because [an engineered plague made it amount to certain death](https://www.gregegan.net/MISC/MORAL/Moral.html). Would we then approve of censoring the concept itself, forbidding the knowledge that same-sex attraction was ever a thing? And homosexuality has other correlates. [(The stereotypes of masculine lesbians and feminine gay men are empirically grounded.)](/papers/lippa-gender-related_traits_in_gays.pdf) Given the plague, would it be better not to notice the clusters—for gay people to possibly be left with some vague sense that there's something unusual about them, and not have a concept to name it?
 
-Or consider transsexualism. Hormone replacement therapy has deeply imperfect results (especially for MtFs who have already been through puberty), as do sex reassignment surgeries, which are also expensive. Would it be better if the existence of transsexuality were kept secret, and only rich and likely-to-pass gender-dysphoric people be discretely told that transitioning was an option?
+Or consider transsexualism. Hormone replacement therapy has deeply imperfect results (especially for MtFs who have already been through puberty), as do sex reassignment surgeries, which are also expensive. Would it be better if the existence of transsexuality were kept secret, and only rich and likely-to-pass gender-dysphoric people were discreetly told that transitioning was an option? The naïve utilitarian case is again straightforward: rich and attractive gender-dysphoric people get to live the dream (and [pass better in a Society where the possibility of someone being trans isn't in people's hypothesis space](https://unremediatedgender.space/2020/Dec/crossing-the-line/)), while what the poor and physically unsuitable (_e.g._, tall would-be MtFs) don't know won't make them sad.[^earning-potential] I think the reason we don't do this in the real world isn't primarily because real Societies aren't as well-coordinated as the fictional dath ilani.
 
-The naïve utilitarian case is again straightforward: rich and attractive gender-dysphoric people get to live the dream (and [pass better in a Society where the possibility of someone being trans isn't in people's hypothesis space](https://unremediatedgender.space/2020/Dec/crossing-the-line/)), while the poor and physically unsuitable don't 
+[^earning-potential]: Although note that the "affected people with high earning potential would prefer to know because it's relevant to whether they should try to become rich" argument againt the sadism coverup goes through identically.
 
-[TODO: the regime would be a utilitarian benefit, even if it had errors on e.g. poor but smart MtFs who _would_ work really hard to pay for surgery]
+Or consider how the real world handles pedophilia. This is a sexuality that we do not want to be practiced, so we stigmatize it and criminalize its practice. We do not censor the concept. Given that the tendency exists (and is not merely a cultural self-fulfilling prophecy that wouldn't exist if it weren't named), it's better to have a concept about it that can be reasoned about and guarded against, rather than a blank spot on our map. Imagine a young man noticing he's attracted to children—or for that matter, an abused child—having no idea what was happening to them, because Society's benevolent censors decided that it was better that people not have concepts for this aspect of reality. Is that going to end well? How do you get help for a problem you're not supposed to have a word for?
 
-Or consider how the real world handles pedophilia. This is a sexuality that we do not want to be practiced, so we stigmatize it and criminalize its practice. We do not censor the concept. Given that the tendency exists (and is not merely a cultural self-fulfilling prophecy that wouldn't exist if it weren't named), it's better to have a concept about it that can be reasoned about, rather than a blank spot on our map. Imagine a young man noticing he's attracted to children—or for that matter, an abused child—having _no idea what was happening to them_, because Society's benevolent censors decided that it was better that people not have concepts for this aspect of reality. Is that going to end well? How do you get help for a problem you're not supposed to have a word for?
-
-
-[TODO—
-  * the empirical setting of probabilities and utilities just happening to settle such that ignorance is the best policy
-
-]
-
-
-### The Kitchen Knife Portrayal Semiconspriacy
-
-[TODO—
-
-     * Word of God says, "there's also a deliberate semiconspiracy whereby movies make standard kitchen knives look much deadlier and easier to wield than they actually are, so that people who suddenly go nuts won't improvise much more dangerous weapons than that"
-     * "too nuts to see past cached thoughts" presupposes a specific model of mental illness that I think is importantly backwards; while I was psychotic, my problem was the _opposite_ of not being able to "see past cached thoughts": on the contrary, I was having _lots_ of new ideas that I had never thought of before (<http://zackmdavis.net/blog/2017/02/cognitive-bayesian-therapy-i/>), and would never have thought of in my normal state—it's just that, after I got some sleep, I decided that all of my new ideas were clearly false, _which is why_ we call the psychotic state "crazy", and the normal state "sane".
-         * You can't leak to the general public without leaking to crazy people. Where do you think they come from?
-     * the mechanism by which the plan positively contributes to the goal, is deception: the plan works _because_ if people who want to commit violence have _less accurate beliefs_ about how to effectively commit violence, they will be less effective at their goal of committing violence.
-     * If you were just trying to reduce murders, is this hte plan you would pick? Obviously not. (Think about how you would solve the problem "on Earth"!) Making it easier to commit people is a much more direct mechanism. The algorithm that promoted the movie-misportrayal to your attention is one that favors deception.
-         * "It's targeted at crazy people" excuse suggests that it's OK to lie to people you've labeled as crazy. But Yudkowsky infamously says this about all Earthlings. What should we infer about whether we should trust him?
-     * "i presume ilani who notice the trope also then deduce the obvious consequence of the trope"
-         * If anything, "there's a deliberate conspiracy to mislead people about the difficulty of murder by stabbing" is the kind of thought that someone is _more likely_ to have as a paranoid delusion than otherwise! It's as if dath ilan is an exotic environment where mind-states that are tuned to hypothesize conspiracies everywhere are _adaptive_, in contrast to how on Earth, people who see conspiracies everywhere are wrong.
-         * this is correlated insanity that loves clever deceptions, not actually being smart and doing a neutral policy search
-     * A much larger cost is the frustration of ornery, nitpicky nerds who _want realistic fiction_, and don't want their favorite artform perverted to _manipulate extremely rare criminal-insanity cases_. Earth has Andy Weir fans and Greg Egan fans! When Andy Weir or Greg Egan sit down to write a novel or a screenplay, they are trying to paint a picture of _a world that makes sense_. They are not trying to manipulate rare social outcomes. Is that that kind of respect-for-reality just _not a thing_ in dath ilani art? Are they so uniformly, monomanically obsessed with trolling their perceived inferiors, that the voice of, "Knives Don't Actually Work That Way; Knives Don't Actually Work That Way _Even When Saying That Out Loud Increases Murders_; Knives Don't Actually Work That Way _Even When a Prediction Market Says That Saying That Out Loud Increases Murders_", has no power in the movie industry whatsoever?
-]
+One could, of course, try to defend the sadism/masochism coverup by authorial fiat—to simply assert that the empirical setting of probabilities and utilities is such that the naïve utilitarian case gets the right the answer in the true utility calculus and all the second-order hand-wringing about the diffuse costs of ignorance and the need to cover up the cover-ups is just empirically too small to matter, and that the architects of the cover-up are in a position to know this. This seems literarily unsatisfying, for the same reason it would be literarily unsatisfying for a fantasy author to have to declare that the orcs that our protagonists kill are philosophical zombies. The obviously _ad hoc_ nature of the patch validates the criticism of the unpatched story.
 
 
 ## Conspiracy Culture Opposes Living in Truth
 
 ### Not All Alleged Infohazards Are Alike
+
+
 
 [TODO—
  * movie spoilers and homework problems and nuclear/AI secrets, and threats, have an obvious rationale
@@ -261,7 +240,6 @@ Someone else said he was "pretty leery of 'ignore whether models are painful' as
 
 Dath ilan [is _fiction_](https://www.lesswrong.com/posts/rHBdcHGLJ7KvLJQPk/the-logical-fallacy-of-generalization-from-fictional), I pointed out. Dath ilan _does not exist_. I thought it was a horrible distraction to try to see our world through Thellim's eyes and feel contempt over how much better things must be on dath ilan (which, to be clear, again, _does not exist_), when one could be looking through the eyes of an ordinary reader of Robin Hanson's blog in 2008 (the _real_ 2008, which _actually happened_), and seeing everything we've lost.
 
-[As it was taught to me then](https://www.lesswrong.com/posts/iiWiHgtQekWNnmE6Q/if-you-demand-magic-magic-won-t-help): if you demand Keepers, _Keepers won't help_.  If I'm going to be happy anywhere, or achieve greatness anywhere, or learn true secrets anywhere, or save the world anywhere, or feel strongly anywhere, or help people anywhere—I may as well do it _on Earth_.
-
 ]
 
+[As it was taught to me then](https://www.lesswrong.com/posts/iiWiHgtQekWNnmE6Q/if-you-demand-magic-magic-won-t-help): if I'm going to be happy anywhere, or achieve greatness anywhere, or save the world anywhere, or feel strongly anywhere, or help people anywhere—I may as well do it on Earth.

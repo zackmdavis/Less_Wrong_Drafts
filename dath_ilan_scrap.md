@@ -1,3 +1,9 @@
+Things to ask/mention in the chatrooom—
+ * where was the tag about Carissa not believing that people would be so obedient to obey the cities
+ * Yudkowsky said "because it's fun" is ridiculous and hate-warped, but I think I have textual evidence for it
+
+
+
 -------
 
 [OUTLINE—
@@ -328,8 +334,6 @@ the bioweapons accusation is unhinged, but the problem with secrecy is, I don't 
   * They do manage to censor sex information for children, but "age" is a Schelling cateogry in human Society; you can limit epistemic damage somewhat
 
 
-Things to ask the chatrooom—
- * where was the tag about Carissa not believing that people would be so obedient to obey the cities
 
 
 
@@ -354,3 +358,22 @@ https://discord.com/channels/936151692041400361/954750671280807968/1391523956053
 
 https://x.com/allTheYud/status/2092381508262891960
 > Now of course Earth is not dath ilan and of course the Earthlings are constantly tripping over themselves and not always innocently.  But the Vassar agenda, I would predict sight unseen, is to get you emotionally stuck on this fact and cultivating a sense of betrayal about it.
+
+
+
+
+
+### The Kitchen Knife Portrayal Semiconspriacy
+
+[TODO—
+     * Word of God says, "there's also a deliberate semiconspiracy whereby movies make standard kitchen knives look much deadlier and easier to wield than they actually are, so that people who suddenly go nuts won't improvise much more dangerous weapons than that"
+     * "too nuts to see past cached thoughts" presupposes a specific model of mental illness that I think is importantly backwards; while I was psychotic, my problem was the _opposite_ of not being able to "see past cached thoughts": on the contrary, I was having _lots_ of new ideas that I had never thought of before (<http://zackmdavis.net/blog/2017/02/cognitive-bayesian-therapy-i/>), and would never have thought of in my normal state—it's just that, after I got some sleep, I decided that all of my new ideas were clearly false, _which is why_ we call the psychotic state "crazy", and the normal state "sane".
+         * You can't leak to the general public without leaking to crazy people. Where do you think they come from?
+     * the mechanism by which the plan positively contributes to the goal, is deception: the plan works _because_ if people who want to commit violence have _less accurate beliefs_ about how to effectively commit violence, they will be less effective at their goal of committing violence.
+     * If you were just trying to reduce murders, is this hte plan you would pick? Obviously not. (Think about how you would solve the problem "on Earth"!) Making it easier to commit people is a much more direct mechanism. The algorithm that promoted the movie-misportrayal to your attention is one that favors deception.
+         * "It's targeted at crazy people" excuse suggests that it's OK to lie to people you've labeled as crazy. But Yudkowsky infamously says this about all Earthlings. What should we infer about whether we should trust him?
+     * "i presume ilani who notice the trope also then deduce the obvious consequence of the trope"
+         * If anything, "there's a deliberate conspiracy to mislead people about the difficulty of murder by stabbing" is the kind of thought that someone is _more likely_ to have as a paranoid delusion than otherwise! It's as if dath ilan is an exotic environment where mind-states that are tuned to hypothesize conspiracies everywhere are _adaptive_, in contrast to how on Earth, people who see conspiracies everywhere are wrong.
+         * this is correlated insanity that loves clever deceptions, not actually being smart and doing a neutral policy search
+     * A much larger cost is the frustration of ornery, nitpicky nerds who _want realistic fiction_, and don't want their favorite artform perverted to _manipulate extremely rare criminal-insanity cases_. Earth has Andy Weir fans and Greg Egan fans! When Andy Weir or Greg Egan sit down to write a novel or a screenplay, they are trying to paint a picture of _a world that makes sense_. They are not trying to manipulate rare social outcomes. Is that that kind of respect-for-reality just _not a thing_ in dath ilani art? Are they so uniformly, monomanically obsessed with trolling their perceived inferiors, that the voice of, "Knives Don't Actually Work That Way; Knives Don't Actually Work That Way _Even When Saying That Out Loud Increases Murders_; Knives Don't Actually Work That Way _Even When a Prediction Market Says That Saying That Out Loud Increases Murders_", has no power in the movie industry whatsoever?
+]
