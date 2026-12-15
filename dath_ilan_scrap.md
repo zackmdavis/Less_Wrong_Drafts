@@ -3,6 +3,7 @@ Things to ask/mention in the chatrooom—
  * Yudkowsky said "because it's fun" is ridiculous and hate-warped, but I think I have textual evidence for it
 
 
+Word of God says "find sex unsatisfying" suggests that it is like the drug case
 
 -------
 
