@@ -1,9 +1,12 @@
+
+
 Things to ask/mention in the chatrooom—
  * where was the tag about Carissa not believing that people would be so obedient to obey the cities
  * Yudkowsky said "because it's fun" is ridiculous and hate-warped, but I think I have textual evidence for it
 
-
-Word of God says "find sex unsatisfying" suggests that it is like the drug case
+Things to address—
+ * Word of God moral is to trust dath ilan but not Cheliax, is kind of sus
+ * Word of God says "find sex unsatisfying" suggests that it is like the drug case
 
 -------
 
@@ -378,3 +381,10 @@ https://x.com/allTheYud/status/2092381508262891960
          * this is correlated insanity that loves clever deceptions, not actually being smart and doing a neutral policy search
      * A much larger cost is the frustration of ornery, nitpicky nerds who _want realistic fiction_, and don't want their favorite artform perverted to _manipulate extremely rare criminal-insanity cases_. Earth has Andy Weir fans and Greg Egan fans! When Andy Weir or Greg Egan sit down to write a novel or a screenplay, they are trying to paint a picture of _a world that makes sense_. They are not trying to manipulate rare social outcomes. Is that that kind of respect-for-reality just _not a thing_ in dath ilani art? Are they so uniformly, monomanically obsessed with trolling their perceived inferiors, that the voice of, "Knives Don't Actually Work That Way; Knives Don't Actually Work That Way _Even When Saying That Out Loud Increases Murders_; Knives Don't Actually Work That Way _Even When a Prediction Market Says That Saying That Out Loud Increases Murders_", has no power in the movie industry whatsoever?
 ]
+
+
+[^threats-as-infohazard]: I'm also happy to admit _threats_ as a class of legitimate infohazard. According to timeless decision theory, rational agents should ignore threats, but working out what counts as a "threat" in the relevant sense can be surprisingly subtle. (If a criminal is otherwise planning to shoot you and take your wallet, but offers to not shoot you if you just hand over the wallet, that's technicaly a trade offer rather than a threat, because it's still in his interests to shoot you if you refuse.) If I'm not a perfect decision theorist, I'm better off if a mob boss just doesn't have my email address to begin with, if I don't trust myself to calculate when I "should" ignore his demands.
+
+https://www.glowfic.com/replies/1865251#reply-1865251
+
+I mean, I would hide the fact that I have an email address from Tony Soprano, but I wouldn't claim that I'm doing it for his benefit! (Hiding information from enemies in a war makes perfect sense.)
